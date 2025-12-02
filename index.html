@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MASSAGER</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<header>
+    <h1 class="neon-glitch">MASSAGER</h1>
+    <div id="username-section">
+        <input type="text" id="username-input" placeholder="نام کاربری خود را وارد کنید">
+        <button id="username-btn">تایید</button>
+    </div>
+</header>
+
+<main>
+    <aside id="contacts">
+        <h2>مخاطبین</h2>
+        <ul id="contact-list">
+            <li class="contact-item">دوست ۱</li>
+            <li class="contact-item">دوست ۲</li>
+            <li class="contact-item">دوست ۳</li>
+        </ul>
+    </aside>
+
+    <section id="chat">
+        <h2>چت</h2>
+        <div id="chat-box"></div>
+        <div id="input-section">
+            <input type="text" id="message-input" placeholder="پیام خود را تایپ کنید">
+            <button id="send-btn">ارسال</button>
+            <button id="emoji-btn">😊</button>
+            <button id="attach-btn">📎</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 MASSAGER</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
